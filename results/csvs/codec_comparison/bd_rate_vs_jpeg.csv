@@ -1,0 +1,5 @@
+pipeline,codec,BD-rate_PSNR_%,BD-rate_SSIM_%
+discrete_3level,adaptive,18.05,23.03
+discrete_3level,webp,-37.4,-31.85
+discrete_4level,adaptive,17.31,22.13
+discrete_4level,webp,-37.4,-31.85

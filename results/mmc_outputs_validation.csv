@@ -1,0 +1,13 @@
+kind,quality,mmc_count,png_count,missing_mmc,extra_mmc,missing_png,extra_png,bad_dimensions,bad_format,status
+discrete_3level,30,500,500,0,0,0,0,0,0,PASS
+discrete_3level,40,500,500,0,0,0,0,0,0,PASS
+discrete_3level,50,500,500,0,0,0,0,0,0,PASS
+discrete_3level,60,500,500,0,0,0,0,0,0,PASS
+discrete_3level,70,500,500,0,0,0,0,0,0,PASS
+discrete_3level,80,500,500,0,0,0,0,0,0,PASS
+discrete_4level,30,500,500,0,0,0,0,0,0,PASS
+discrete_4level,40,500,500,0,0,0,0,0,0,PASS
+discrete_4level,50,500,500,0,0,0,0,0,0,PASS
+discrete_4level,60,500,500,0,0,0,0,0,0,PASS
+discrete_4level,70,500,500,0,0,0,0,0,0,PASS
+discrete_4level,80,500,500,0,0,0,0,0,0,PASS

@@ -1,0 +1,41 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset images and archives
+data/coco/val2017/
+data/coco/*.zip
+data/coco/annotations/*train*.json
+data/coco/annotations/captions_val2017.json
+data/coco/annotations/person_keypoints_val2017.json
+
+# Model weights
+*.pt
+
+# Generated compressed images
+basic_compressed_images/
+results/compressed_images/
+results/mmc_outputs/
+results/basic_mmc_outputs/*.png
+
+# Large cached predictions
+results/predictions/
+
+# Generated saliency maps
+results/saliency_maps/*.npz
+results/saliency_maps/*.png
+
+# Temporary files
+*.tmp
+.DS_Store
+Thumbs.db
+temp_repo/
+
+# Exclude nested generated MMC images
+results/basic_mmc_outputs/**/*.png
